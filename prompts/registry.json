@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "versions": [
+    {
+      "strategy": "S1",
+      "version": "1.1",
+      "status": "frozen_baseline",
+      "directory": "prompts/s1/v1.1",
+      "prompt_sha256": "adb3a3d87531b27d37d536cadff7f44124283d83d997a845679a090d11e72d62",
+      "ciphertext_sha256": "8d65f78f2025c3f3b9534d8dced96a9255babeb5dc7abe1f4b31d773d98d6ba8",
+      "parameters_sha256": "bdbfb8bd8c0f1ebd9f0ddd2a8cc47dddd4a9d811f9f5ae5a6e7f69f4ca858db1"
+    },
+    {
+      "strategy": "S1",
+      "version": "1.2",
+      "status": "scheduled",
+      "directory": "prompts/s1/v1.2",
+      "prompt_sha256": "b52ce6be1af050817b840dc9584eb97a3ff41d491c8bcbfc88aba097bf9e55f7",
+      "ciphertext_sha256": "1eafe666d6786cc3345e6c27204c60028b86364feffc336868511a01eac12f8c",
+      "parameters_sha256": "5f45947bcc31d4ee513eb1c4d89d7854630aaa44e72344dfdb63e4d8a37696fa"
+    }
+  ],
+  "current_versions": {
+    "S1": "1.2"
+  },
+  "current_prompt_version": "1.2",
+  "baseline_version": "1.1"
+}
