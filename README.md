@@ -4,8 +4,11 @@
 
 | 版本或快照日 | 状态 | 文件 |
 |---|---|---|
-| 1.2 | 当前运行版 | [密文](prompts/s1/v1.2/prompt.enc) · [元数据](prompts/s1/v1.2/metadata.json) |
+| V4.3.2 | 冻结测试版，默认导出 | [密文](prompts/s1/v4.3.2/prompt.enc) · [元数据](prompts/s1/v4.3.2/metadata.json) |
+| 1.2 | 原执行版 | [密文](prompts/s1/v1.2/prompt.enc) · [元数据](prompts/s1/v1.2/metadata.json) |
 | 1.1 | 历史基线 | [密文](prompts/s1/v1.1/prompt.enc) · [元数据](prompts/s1/v1.1/metadata.json) |
+
+V4.3.2 沿用本次研究的统一版本号。此次归档保留旧版与基线，不变更执行程序或定时任务。
 
 ## 项目范围
 

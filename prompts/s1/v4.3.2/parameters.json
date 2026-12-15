@@ -1,0 +1,8 @@
+{
+  "strategy": "S1",
+  "strategy_version": "4.3.2",
+  "format": "sealed_prompt_reference",
+  "source": "prompt.enc",
+  "prompt_sha256": "242116e55ec109c28776ec1c68a2fe165769bbdb961590d15317f46bb5cf7f1d",
+  "runtime_override": false
+}

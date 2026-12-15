@@ -1,0 +1,17 @@
+{
+  "strategy": "S1",
+  "version": "4.3.2",
+  "status": "frozen_research",
+  "prompt_sha256": "242116e55ec109c28776ec1c68a2fe165769bbdb961590d15317f46bb5cf7f1d",
+  "ciphertext_sha256": "db9ca698ec90576c3c9e420cacdd93c8f3b54a8e77fa29a99f47f1e65faa7d27",
+  "parameters_sha256": "d88bd1c92d6d9b7675372cb1882624cc60a0b3932e055d712f15b6ea5fbd49df",
+  "parent_version": "1.2",
+  "algorithm": "AES-256-GCM",
+  "sealed_on": "2026-12-15",
+  "source": "V4.3.2 独立提示词冻结版",
+  "title": "底部三倍量突破",
+  "stage": "首板前",
+  "change": "更新研究提示词与验证口径，保留历史版本和执行基线。",
+  "same_input_replay": "not_run",
+  "deployment": "archive_only"
+}

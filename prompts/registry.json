@@ -18,11 +18,20 @@
       "prompt_sha256": "b52ce6be1af050817b840dc9584eb97a3ff41d491c8bcbfc88aba097bf9e55f7",
       "ciphertext_sha256": "1eafe666d6786cc3345e6c27204c60028b86364feffc336868511a01eac12f8c",
       "parameters_sha256": "5f45947bcc31d4ee513eb1c4d89d7854630aaa44e72344dfdb63e4d8a37696fa"
+    },
+    {
+      "strategy": "S1",
+      "version": "4.3.2",
+      "status": "frozen_research",
+      "directory": "prompts/s1/v4.3.2",
+      "prompt_sha256": "242116e55ec109c28776ec1c68a2fe165769bbdb961590d15317f46bb5cf7f1d",
+      "ciphertext_sha256": "db9ca698ec90576c3c9e420cacdd93c8f3b54a8e77fa29a99f47f1e65faa7d27",
+      "parameters_sha256": "d88bd1c92d6d9b7675372cb1882624cc60a0b3932e055d712f15b6ea5fbd49df"
     }
   ],
   "current_versions": {
-    "S1": "1.2"
+    "S1": "4.3.2"
   },
-  "current_prompt_version": "1.2",
+  "current_prompt_version": "4.3.2",
   "baseline_version": "1.1"
 }
